@@ -24,4 +24,4 @@ def summarize_text(text, length):
         return response.text
 
     except Exception as e:
-        return f"Error: {str(e)}"
+        return f"⚠️ API Error: {str(e)}"
